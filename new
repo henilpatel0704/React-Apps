@@ -1,0 +1,17 @@
+<article>
+  <h1>My First Component</h1>
+  <ol>
+    <li>Components: UI Building Blocks</li>
+    <li>Defining a Component</li>
+    <li>Using a Component</li>
+  </ol>
+</article>
+    <img
+      src="https://react.dev/images/docs/scientists/MK3eW3Am.jpg"
+      alt="Katherine Johnson"
+    />
+    <img
+      className="avatar"
+      src="https://react.dev/images/docs/scientists/7vQD0fPs.jpg"
+      alt="Gregorio Y. Zara"
+    />
